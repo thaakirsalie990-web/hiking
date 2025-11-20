@@ -604,6 +604,100 @@ a {
 }
 
 /* =========================================
+   REVIEWS SECTION
+   ========================================= */
+.reviews {
+  padding: 6rem 0;
+  background-color: #ffffff;
+}
+.reviews__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+  /* 3 Columns on Desktop */
+}
+@media (min-width: 1024px) {
+  .reviews__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4rem;
+  }
+}
+
+.review-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.review-card {
+  /* Decorative Quote Mark */
+}
+.review-card::before {
+  content: "“";
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-family: "Playfair Display", serif;
+  font-size: 6rem;
+  line-height: 1;
+  color: #cf5c5c;
+  opacity: 0.1;
+  pointer-events: none;
+}
+.review-card__header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.review-card__avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #f9f9f9;
+}
+.review-card__info {
+  display: flex;
+  flex-direction: column;
+}
+.review-card__name {
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  color: #333333;
+  font-weight: 700;
+}
+.review-card__tour {
+  font-size: 0.75rem;
+  color: #666666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+}
+.review-card__rating {
+  color: #cf5c5c;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+.review-card__text {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.95rem;
+  color: #666666;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* =========================================
    VARIABLES
    ========================================= */
 /* Colors */

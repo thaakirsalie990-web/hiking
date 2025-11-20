@@ -208,3 +208,104 @@ $bp-desktop: 1024px;
         opacity: 0.6;
     }
 }
+
+/* =========================================
+   REVIEWS SECTION
+   ========================================= */
+.reviews {
+    padding: $spacing-xl 0;
+    background-color: $color-bg;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: $spacing-md;
+        margin-top: $spacing-md;
+
+        /* 3 Columns on Desktop */
+        @media (min-width: $bp-desktop) {
+            grid-template-columns: repeat(3, 1fr);
+            gap: $spacing-lg;
+        }
+    }
+}
+
+.review-card {
+    background-color: $color-white;
+    border: 1px solid rgba(0,0,0,0.05);
+    padding: $spacing-md;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    /* Decorative Quote Mark */
+    &::before {
+        content: '“';
+        position: absolute;
+        top: 10px;
+        right: 20px;
+        font-family: $font-serif;
+        font-size: 6rem;
+        line-height: 1;
+        color: $color-accent;
+        opacity: 0.1;
+        pointer-events: none;
+    }
+
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+
+    &__avatar {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid $color-bg-alt;
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__name {
+        font-family: $font-serif;
+        font-size: 1.1rem;
+        color: $color-primary;
+        font-weight: 700;
+    }
+
+    &__tour {
+        font-size: 0.75rem;
+        color: $color-secondary;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-top: 2px;
+    }
+
+    &__rating {
+        color: $color-accent;
+        font-size: 1rem;
+        margin-bottom: 15px;
+        letter-spacing: 2px;
+    }
+
+    &__text {
+        font-family: $font-sans;
+        font-size: 0.95rem;
+        color: $color-secondary;
+        line-height: 1.6;
+        font-style: italic;
+    }
+}
