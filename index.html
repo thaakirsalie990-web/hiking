@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiking Tours in Russia</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat&family=Montserrat:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/output.css">
+</head>
+<body>
+
+    <!-- Navigation Overlay (Mobile) -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav__list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Tours</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">For Tourists</a></li>
+            <li><a href="#">Reviews</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <nav class="navbar">
+            <div class="navbar__container">
+                <div class="navbar__logo">
+                    <!-- Simple SVG Logo Placeholder -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 21h18M5 21V7l8-4 8 4v14" />
+                    </svg>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <ul class="navbar__menu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Tours</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">For Tourists</a></li>
+                    <li><a href="#">Reviews</a></li>
+                </ul>
+
+                <div class="navbar__contact">
+                    <a href="tel:+79119012173">+7 (911) 901-2173</a>
+                </div>
+
+                <button class="navbar__toggle" id="navToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="hero__content">
+            <h1 class="hero__title">Hiking Tours <br>in Russia</h1>
+            <p class="hero__subtitle">Collect moments, not things</p>
+        </div>
+        
+        <!-- Jagged edge effect handled in CSS -->
+    </header>
+
+    <!-- Filter Section -->
+    <section class="filter">
+        <div class="container">
+            <h2 class="section-title text-center">Choose Your Route</h2>
+            
+            <form class="filter__form">
+                <div class="filter__group">
+                    <label for="location" class="sr-only">Location</label>
+                    <select id="location" class="filter__select">
+                        <option value="">Altai</option>
+                        <option value="crimea">Crimea</option>
+                        <option value="elbrus">Elbrus</option>
+                    </select>
+                </div>
+
+                <div class="filter__group">
+                    <label for="type" class="sr-only">Hike Type</label>
+                    <select id="type" class="filter__select">
+                        <option value="">Hiking</option>
+                        <option value="climbing">Climbing</option>
+                        <option value="rafting">Rafting</option>
+                    </select>
+                </div>
+
+                <div class="filter__group">
+                    <label for="date" class="sr-only">Date</label>
+                    <select id="date" class="filter__select">
+                        <option value="">February</option>
+                        <option value="march">March</option>
+                        <option value="april">April</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn--outline">Find Tour</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Tours List -->
+    <main class="tours">
+        
+       <!-- Tour 1 -->
+        <article class="tour-card">
+            <div class="tour-card__image-wrapper">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Climbing Elbrus" class="tour-card__img">
+            </div>
+            <div class="tour-card__content">
+                <div class="tour-card__number">01.</div>
+                <h3 class="tour-card__title">Climbing Elbrus</h3>
+                <ul class="tour-card__details">
+                    <li>Duration of hiking route: 10 days</li>
+                    <li>Group meeting: Sept 14, Elbrus Village</li>
+                    <li>Route length: 50 km</li>
+                </ul>
+                <a href="#" class="btn-link">More Details</a>
+            </div>
+        </article>
+
+        <!-- Tour 2 -->
+        <article class="tour-card tour-card--reverse">
+            <div class="tour-card__image-wrapper">
+                <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hiking in Crimea" class="tour-card__img">
+            </div>
+            <div class="tour-card__content">
+                <div class="tour-card__number">02.</div>
+                <h3 class="tour-card__title">Hiking in Crimea</h3>
+                <ul class="tour-card__details">
+                    <li>Duration of hiking route: 11 days</li>
+                    <li>Dates: September 12-22</li>
+                    <li>Walking distance: approx. 60 km</li>
+                </ul>
+                <a href="#" class="btn-link">More Details</a>
+            </div>
+        </article>
+
+        <!-- Tour 3 -->
+        <article class="tour-card">
+            <div class="tour-card__image-wrapper">
+                <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Journey through Altai" class="tour-card__img">
+            </div>
+            <div class="tour-card__content">
+                <div class="tour-card__number">03.</div>
+                <h3 class="tour-card__title">Journey through Altai</h3>
+                <ul class="tour-card__details">
+                    <li>Duration of hiking route: 11 days</li>
+                    <li>Dates: September 12-22</li>
+                    <li>Walking distance: approx. 60 km</li>
+                </ul>
+                <a href="#" class="btn-link">More Details</a>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Contact / Submit Section -->
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title text-center">Have Questions?</h2>
+            <p class="contact__text text-center">Leave a request and we will contact you with all the details.</p>
+            
+            <form class="contact__form">
+                <div class="contact__group-row">
+                    <input type="text" class="contact__input" placeholder="Your Name" required>
+                    <input type="tel" class="contact__input" placeholder="Phone Number">
+                </div>
+                <input type="email" class="contact__input" placeholder="Email Address" required>
+                <textarea class="contact__textarea" placeholder="Your Message..." rows="4"></textarea>
+                
+                <div class="text-center">
+                    <button type="submit" class="btn btn--primary">Send Message</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            
+            <!-- Brand Column -->
+            <div class="footer__col">
+                <div class="footer__logo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 21h18M5 21V7l8-4 8 4v14" />
+                    </svg>
+                    <span>Hiking Russia</span>
+                </div>
+                <p class="footer__desc">
+                    Unforgettable journeys through the wildest and most beautiful places in Russia. Collect moments, not things.
+                </p>
+            </div>
+
+            <!-- Links Column -->
+            <div class="footer__col">
+                <h4 class="footer__title">Menu</h4>
+                <ul class="footer__links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Tours</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">For Tourists</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="footer__col">
+                <h4 class="footer__title">Contacts</h4>
+                <ul class="footer__contact-info">
+                    <li><a href="tel:+79119012173">+7 (911) 901-2173</a></li>
+                    <li><a href="mailto:hello@hikingrussia.com">hello@hikingrussia.com</a></li>
+                    <li>Moscow, Russia</li>
+                </ul>
+            </div>
+
+            <!-- Socials Column -->
+            <div class="footer__col">
+                <h4 class="footer__title">Follow Us</h4>
+                <div class="footer__socials">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Telegram">TG</a>
+                    <a href="#" aria-label="VKontakte">VK</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>&copy; 2025 Hiking Russia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script/script.js" defer></script>
+</body>
+</html>
