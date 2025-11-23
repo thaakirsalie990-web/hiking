@@ -1,34 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- meta -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hiking Tours in Russia</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Caveat&family=Montserrat:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Style Sheet -->
     <link rel="stylesheet" href="css/output.css">
+    <!-- title -->
+    <title>Hiking Tours in Russia</title>
 </head>
 <body>
 
-    <!-- Navigation Overlay (Mobile) -->
+    <!--=============================
+        Navigation 
+    =============================== -->
     <div class="mobile-nav" id="mobileNav">
         <ul class="mobile-nav__list">
             <li><a href="#">Home</a></li>
-            <li><a href="#">Tours</a></li>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">For Tourists</a></li>
-            <li><a href="#">Reviews</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#reviews">Reviews</a></li>
         </ul>
     </div>
-
-    <!-- Hero Section -->
-    <header class="hero">
-        <nav class="navbar">
+    
+    <nav class="navbar">
             <div class="navbar__container">
                 <div class="navbar__logo">
-                    <!-- Simple SVG Logo Placeholder -->
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M3 21h18M5 21V7l8-4 8 4v14" />
                     </svg>
@@ -37,10 +39,10 @@
                 <!-- Desktop Menu -->
                 <ul class="navbar__menu">
                     <li><a href="#">Home</a></li>
-                    <li><a href="#">Tours</a></li>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">For Tourists</a></li>
-                    <li><a href="#">Reviews</a></li>
+                    <li><a href="#tours">Tours</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
                 </ul>
 
                 <div class="navbar__contact">
@@ -55,15 +57,22 @@
             </div>
         </nav>
 
+    <!--=============================
+            Hero Section 
+    =============================== -->
+    <header class="hero">
+        
+
         <div class="hero__content">
             <h1 class="hero__title">Hiking Tours <br>in Russia</h1>
             <p class="hero__subtitle">Collect moments, not things</p>
         </div>
-        
-        <!-- Jagged edge effect handled in CSS -->
+
     </header>
 
-    <!-- Filter Section -->
+    <!--=============================
+        Filter Section 
+    =============================== -->
     <section class="filter">
         <div class="container">
             <h2 class="section-title text-center">Choose Your Route</h2>
@@ -101,8 +110,10 @@
         </div>
     </section>
 
-    <!-- Tours List -->
-    <main class="tours">
+    <!--=============================
+        Tours list 
+    =============================== -->
+    <main class="tours" id="tours">
         
        <!-- Tour 1 -->
         <article class="tour-card">
@@ -156,9 +167,62 @@
         </article>
 
     </main>
+
+    <!--=============================
+        About Us section 
+    =============================== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__grid">
+                
+                <!-- Text Content -->
+                <div class="about__content">
+                    <h2 class="section-title">Who We Are</h2>
+                    <p class="about__subtitle">More than just a travel agency.</p>
+                    
+                    <p class="about__text">
+                        We are a team of professional climbers and nature enthusiasts dedicated to showing you the wildest, most beautiful corners of Russia. 
+                        Since 2015, we have been organizing safe and unforgettable expeditions, from the snowy peaks of Elbrus to the lush trails of Altai.
+                    </p>
+                    
+                    <p class="about__text">
+                        Our philosophy is simple: safety first, comfort second, and memories forever. We take care of all the logistics so you can focus on the journey.
+                    </p>
+
+                    <!-- Stats / Numbers -->
+                    <div class="about__stats">
+                        <div class="stat-item">
+                            <span class="stat-item__number">10+</span>
+                            <span class="stat-item__label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-item__number">500+</span>
+                            <span class="stat-item__label">Groups Led</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-item__number">100%</span>
+                            <span class="stat-item__label">Safety Record</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image Composition -->
+                <div class="about__images">
+                    <!-- Main Image -->
+                    <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Group of hikers" class="about__img-main">
+                    
+                    <!-- Decorative Small Image -->
+                    <img src="https://images.unsplash.com/photo-1533240332313-0db49b459ad6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Compass and Map" class="about__img-small">
+                </div>
+
+            </div>
+        </div>
+    </section>
     
-    <!-- Reviews Section -->
-    <section class="reviews">
+    <!--=============================
+        Review Section
+    =============================== -->
+    <section class="reviews" id="reviews">
         <div class="container">
             <h2 class="section-title text-center">What Travelers Say</h2>
             
@@ -219,8 +283,10 @@
         </div>
     </section>
 
-    <!-- Contact / Submit Section -->
-    <section class="contact">
+    <!--=============================
+        Contact Section 
+    =============================== -->
+    <section class="contact" id="contact">
         <div class="container">
             <h2 class="section-title text-center">Have Questions?</h2>
             <p class="contact__text text-center">Leave a request and we will contact you with all the details.</p>
@@ -240,7 +306,9 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    <!--=============================
+        Footer 
+    =============================== -->
     <footer class="footer">
         <div class="footer__container container">
             
